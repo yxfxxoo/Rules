@@ -1,0 +1,67 @@
+# =======================================
+# Meta 四件套分流规则
+# 覆盖应用：Instagram / Facebook / Threads / Muse（Meta AI）
+# 规则不带策略，走向由 Surge 配置里 RULE-SET 行末的策略决定
+# =======================================
+
+# ── Meta 公共基础设施（四个应用共用）──
+# Meta 主域
+DOMAIN-SUFFIX,meta.com
+# Facebook 网络基础
+DOMAIN-SUFFIX,facebook.net
+# Meta 专用 CDN（图片 / 视频 / 静态资源）
+DOMAIN-SUFFIX,fbcdn.net
+# Meta 媒体节点关键词
+DOMAIN-KEYWORD,scontent
+# Meta 安全 / 隐私
+DOMAIN-SUFFIX,metacert.net
+
+# ── Instagram ──
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN,accounts.instagram.com
+DOMAIN,i.instagram.com
+DOMAIN,api.instagram.com
+DOMAIN,graph.instagram.com
+DOMAIN,scontent.cdninstagram.com
+DOMAIN,video.cdninstagram.com
+DOMAIN,live.cdninstagram.com
+DOMAIN,static.cdninstagram.com
+
+# ── Facebook ──
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN,graph.facebook.com
+DOMAIN,api.facebook.com
+DOMAIN,login.facebook.com
+DOMAIN,connect.facebook.net
+DOMAIN,edge-chat.facebook.com
+DOMAIN,upload.facebook.com
+DOMAIN,rupload.facebook.com
+DOMAIN,stream.facebook.com
+DOMAIN,video.xx.fbcdn.net
+DOMAIN,static.xx.fbcdn.net
+DOMAIN,external.xx.fbcdn.net
+# Messenger（Facebook 内嵌）
+DOMAIN,m.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN,mqtt.facebook.com
+DOMAIN,push.facebook.com
+# 广告系统
+DOMAIN,an.facebook.com
+DOMAIN,advertising.facebook.com
+DOMAIN-SUFFIX,atdmt.com
+
+# ── Threads ──
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN,graph.threads.net
+
+# ── Muse（Meta AI）──
+DOMAIN-SUFFIX,meta.ai
+DOMAIN,ai.meta.com
+DOMAIN,ai.developer.meta.com
+DOMAIN,aidemos.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
