@@ -1,77 +1,77 @@
 # ════════════════════════════════════════
 # > F1 TV
-#DOMAIN-SUFFIX,akamaized.net,US
-DOMAIN-SUFFIX,newrelic.com,NL
-DOMAIN-SUFFIX,bitmovin.com,NL
-DOMAIN-SUFFIX,f1esports.com,NL
-DOMAIN-SUFFIX,f1manager.com,NL
-DOMAIN-SUFFIX,f1play.com,NL
-DOMAIN-SUFFIX,formula1.com,NL
+#DOMAIN-SUFFIX,akamaized.net
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,bitmovin.com
+DOMAIN-SUFFIX,f1esports.com
+DOMAIN-SUFFIX,f1manager.com
+DOMAIN-SUFFIX,f1play.com
+DOMAIN-SUFFIX,formula1.com
 # ════════════════════════════════════════
 # > 緯來電視網
-DOMAIN-KEYWORD,mobileapi,TW
-DOMAIN-KEYWORD,videoland,TW
-DOMAIN-SUFFIX,videoland.com.tw,TW
-DOMAIN-SUFFIX,vl.com.tw,TW
-DOMAIN-SUFFIX,vlott.com.tw,TW
-DOMAIN-SUFFIX,videolandinc.com.tw,TW
-DOMAIN-SUFFIX,hinet.net,TW
-DOMAIN-SUFFIX,cht.com.tw,TW
+DOMAIN-KEYWORD,mobileapi
+DOMAIN-KEYWORD,videoland
+DOMAIN-SUFFIX,videoland.com.tw
+DOMAIN-SUFFIX,vl.com.tw
+DOMAIN-SUFFIX,vlott.com.tw
+DOMAIN-SUFFIX,videolandinc.com.tw
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,cht.com.tw
 # ════════════════════════════════════════
 # > SBS On Demand（环法）澳大利亚🇦🇺
-DOMAIN-KEYWORD,sbs,AU
-DOMAIN-SUFFIX,sbs.com,AU
-DOMAIN-SUFFIX,sbs.sbs,AU
-DOMAIN-SUFFIX,sbsod.com,AU
-DOMAIN-SUFFIX,sbs.com.au,AU
-DOMAIN-SUFFIX,brightcove.com,AU
-DOMAIN-SUFFIX,brightcove.net,AU
-DOMAIN-SUFFIX,bolt.imagin.net,AU
-DOMAIN-SUFFIX,sbsdigital.com.au,AU
-DOMAIN-SUFFIX,scorecardresearch.com,AU
-DOMAIN,sbsaustralia.data.adobedc.net,AU
+DOMAIN-KEYWORD,sbs
+DOMAIN-SUFFIX,sbs.com
+DOMAIN-SUFFIX,sbs.sbs
+DOMAIN-SUFFIX,sbsod.com
+DOMAIN-SUFFIX,sbs.com.au
+DOMAIN-SUFFIX,brightcove.com
+DOMAIN-SUFFIX,brightcove.net
+DOMAIN-SUFFIX,bolt.imagin.net
+DOMAIN-SUFFIX,sbsdigital.com.au
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN,sbsaustralia.data.adobedc.net
 # ════════════════════════════════════════
 # > France TV（环法）法国🇫🇷
-DOMAIN-SUFFIX,ftven.fr,FR
-DOMAIN-SUFFIX,france.tv,FR
-DOMAIN-SUFFIX,ftvcdn.com,FR
-DOMAIN-SUFFIX,ftvcdn.net,FR
-DOMAIN-SUFFIX,francetv.fr,FR
-DOMAIN-SUFFIX,francetvinfo.fr,FR
+DOMAIN-SUFFIX,ftven.fr
+DOMAIN-SUFFIX,france.tv
+DOMAIN-SUFFIX,ftvcdn.com
+DOMAIN-SUFFIX,ftvcdn.net
+DOMAIN-SUFFIX,francetv.fr
+DOMAIN-SUFFIX,francetvinfo.fr
 # ════════════════════════════════════════
 # > ITVX（环法）英国🇬🇧
-DOMAIN-SUFFIX,itv.com,UK
-DOMAIN-SUFFIX,itvx.com,UK
-DOMAIN-KEYWORD,itv-vod,UK
-DOMAIN-SUFFIX,2cnt.net,UK
-DOMAIN-SUFFIX,yoospace.net,UK
-DOMAIN-SUFFIX,itvstatic.com,UK
-DOMAIN-SUFFIX,itv.com.edgekey.net,UK
+DOMAIN-SUFFIX,itv.com
+DOMAIN-SUFFIX,itvx.com
+DOMAIN-KEYWORD,itv-vod
+DOMAIN-SUFFIX,2cnt.net
+DOMAIN-SUFFIX,yoospace.net
+DOMAIN-SUFFIX,itvstatic.com
+DOMAIN-SUFFIX,itv.com.edgekey.net
 # ════════════════════════════════════════
 # >RTVE Play（环法）西班牙🇪🇸
-DOMAIN-KEYWORD,ztnr,ES
-DOMAIN-SUFFIX,rtve.es,ES
-DOMAIN-SUFFIX,irtve.es,ES
-DOMAIN-SUFFIX,rtve.com,ES
-DOMAIN-KEYWORD,mvod.lvlt.rtve.es,ES
-DOMAIN-SUFFIX,rtve.es.edgekey.net,ES
+DOMAIN-KEYWORD,ztnr
+DOMAIN-SUFFIX,rtve.es
+DOMAIN-SUFFIX,irtve.es
+DOMAIN-SUFFIX,rtve.com
+DOMAIN-KEYWORD,mvod.lvlt.rtve.es
+DOMAIN-SUFFIX,rtve.es.edgekey.net
 # ════════════════════════════════════════
 # > RaiPlay（环法）意大利🇮🇹
-DOMAIN-SUFFIX,rai.it,IT
-DOMAIN-SUFFIX,rai.tv,IT
-DOMAIN-SUFFIX,bctv.it,IT
-DOMAIN-SUFFIX,rainet.it,IT
-DOMAIN-SUFFIX,msvdn.net,IT
-DOMAIN-SUFFIX,raiplay.it,IT
-DOMAIN-SUFFIX,omniatest.rai.it,IT
-DOMAIN-SUFFIX,rai-vh.akamaihd.net,IT
+DOMAIN-SUFFIX,rai.it
+DOMAIN-SUFFIX,rai.tv
+DOMAIN-SUFFIX,bctv.it
+DOMAIN-SUFFIX,rainet.it
+DOMAIN-SUFFIX,msvdn.net
+DOMAIN-SUFFIX,raiplay.it
+DOMAIN-SUFFIX,omniatest.rai.it
+DOMAIN-SUFFIX,rai-vh.akamaihd.net
 # ════════════════════════════════════════
 # > iHeart（电台）
-DOMAIN-SUFFIX,iheart.com,US
+DOMAIN-SUFFIX,iheart.com
 # ════════════════════════════════════════
 # > NBC直播必备项
-DOMAIN-SUFFIX,pcdn03.cssott.com,US
+DOMAIN-SUFFIX,pcdn03.cssott.com
 # ════════════════════════════════════════
 # > App必备项
-DOMAIN-SUFFIX,cloudfront.net,US
+DOMAIN-SUFFIX,cloudfront.net
 # ════════════════════════════════════════

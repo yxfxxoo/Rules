@@ -24,4 +24,4 @@ Surge 分流规则模块（.sgmodule），在 Surge 中通过 raw 链接引用�
 RULE-SET,https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1_TV.list,US
 ```
 
-每条规则自带策略时以文件内为准，RULE-SET 行末的策略只作兜底。
+规则行不带策略，统一由 RULE-SET 行末指定的策略决定走向。

@@ -1,15 +1,15 @@
 # ════════════════════════════════════════
 # > Grok & xAI
 # 需与Twitter一致
-DOMAIN-SUFFIX,x.ai,Twitter
-DOMAIN-KEYWORD,grok,Twitter
-DOMAIN-SUFFIX,x-ai.com,Twitter
-DOMAIN-SUFFIX,grok.com,Twitter
+DOMAIN-SUFFIX,x.ai
+DOMAIN-KEYWORD,grok
+DOMAIN-SUFFIX,x-ai.com
+DOMAIN-SUFFIX,grok.com
 # ════════════════════════════════════════
 # > Manus AI
-//DOMAIN-KEYWORD,manus,SG
-//DOMAIN-SUFFIX,manus.im,SG
-//DOMAIN-SUFFIX,manus.ai,SG
-//DOMAIN-SUFFIX,manus.chat,SG
-//DOMAIN-SUFFIX,manuscdn.com,SG
+//DOMAIN-KEYWORD,manus
+//DOMAIN-SUFFIX,manus.im
+//DOMAIN-SUFFIX,manus.ai
+//DOMAIN-SUFFIX,manus.chat
+//DOMAIN-SUFFIX,manuscdn.com
 # ════════════════════════════════════════
