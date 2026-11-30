@@ -24,9 +24,9 @@ DOMAIN-SUFFIX,f1arcade.com
 # ── 播放与流媒体 ──
 # F1 TV 播放器（授权与播放组件）
 DOMAIN-SUFFIX,bitmovin.com
-# F1 TV 直播 / 点播流 CDN（Akamai，范围较大，介意可删）
-DOMAIN-SUFFIX,akamaized.net
-DOMAIN-SUFFIX,akamaihd.net
+# F1 TV 直播 / 点播流 CDN（Akamai，范围较大，已停用：影响面太广）
+# // DOMAIN-SUFFIX,akamaized.net
+# // DOMAIN-SUFFIX,akamaihd.net
 
 # ── App 遥测 ──
 # F1 App 的性能监控与错误上报（与账号同区）
