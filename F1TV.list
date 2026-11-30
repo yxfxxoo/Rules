@@ -1,5 +1,5 @@
 # =======================================
-# F1 TV 与 Formula1 官网 / iOS App 分流规则（精简版）
+# F1 TV 与 Formula1 官网 / iOS App 分流规则（精简版，上限 5 条）
 # 规则不带策略，走向由 Surge 配置里 RULE-SET 行末的策略决定
 # =======================================
 
@@ -7,5 +7,9 @@
 DOMAIN-SUFFIX,formula1.com
 # F1 TV 播放器（授权与播放组件）
 DOMAIN-SUFFIX,bitmovin.com
-# F1 Play（官方竞猜 App 共用账号体系）
+# F1 Play（官方竞猜 App，共用账号体系）
 DOMAIN-SUFFIX,f1play.com
+# F1 App 的性能监控与错误上报（与账号同区，避免区域不一致）
+DOMAIN-SUFFIX,newrelic.com
+# F1 Esports 官方电竞站（与官网共用 F1 账号）
+DOMAIN-SUFFIX,f1esports.com
