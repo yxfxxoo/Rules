@@ -1,0 +1,582 @@
+{
+  "name": "Jennie Icons",
+  "description": "Transparent PNG icons for apps, proxy groups and regions. Source: github.com/jennieveloramae/Icons (MIT License).",
+  "icons": [
+    {
+      "name": "Amazon",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Amazon.png"
+    },
+    {
+      "name": "AmazonMusic",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/AmazonMusic.png"
+    },
+    {
+      "name": "AppStore",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/AppStore.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Apple.png"
+    },
+    {
+      "name": "AppleRadio",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/AppleRadio.png"
+    },
+    {
+      "name": "AppleTV",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/AppleTV.png"
+    },
+    {
+      "name": "BandwagonHost",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/BandwagonHost.png"
+    },
+    {
+      "name": "Bing",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Bing.png"
+    },
+    {
+      "name": "Clash",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Clash.png"
+    },
+    {
+      "name": "ClashHako",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/ClashHako.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Claude.png"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Cloudflare.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Copilot.png"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/DeepSeek.png"
+    },
+    {
+      "name": "Discord",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Discord.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Disney+.png"
+    },
+    {
+      "name": "Docker",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Docker.png"
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Dropbox.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Egern.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Emby.png"
+    },
+    {
+      "name": "EpicGames",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/EpicGames.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Facebook.png"
+    },
+    {
+      "name": "FlClash",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/FlClash.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Gemini.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/GitHub.png"
+    },
+    {
+      "name": "GitLab",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/GitLab.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Google.png"
+    },
+    {
+      "name": "GoogleCloud",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/GoogleCloud.png"
+    },
+    {
+      "name": "GoogleDrive",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/GoogleDrive.png"
+    },
+    {
+      "name": "HBOMax",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/HBOMax.png"
+    },
+    {
+      "name": "Hiddify",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Hiddify.png"
+    },
+    {
+      "name": "HomeKit",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/HomeKit.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Hulu.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Instagram.png"
+    },
+    {
+      "name": "JD",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/JD.png"
+    },
+    {
+      "name": "KakaoTalk",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/KakaoTalk.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Line.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Loon.png"
+    },
+    {
+      "name": "MangoTV",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/MangoTV.png"
+    },
+    {
+      "name": "McDonalds",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/McDonalds.png"
+    },
+    {
+      "name": "Messenger",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Messenger.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Meta.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Microsoft.png"
+    },
+    {
+      "name": "Mihomo",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Mihomo.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Muse.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Netflix.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Notion.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/OneDrive.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/OpenAI.png"
+    },
+    {
+      "name": "OracleCloud",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/OracleCloud.png"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Paramount+.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/PayPal.png"
+    },
+    {
+      "name": "PikPak",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/PikPak.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Pinterest.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/PlayStation.png"
+    },
+    {
+      "name": "PrimeVideo",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/PrimeVideo.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/QuantumultX.png"
+    },
+    {
+      "name": "Quark",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Quark.png"
+    },
+    {
+      "name": "RackNerd",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/RackNerd.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Reddit.png"
+    },
+    {
+      "name": "Rockstar",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Rockstar.png"
+    },
+    {
+      "name": "SamsClub",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/SamsClub.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Shadowrocket.png"
+    },
+    {
+      "name": "Slack",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Slack.png"
+    },
+    {
+      "name": "SpeedTest",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/SpeedTest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Spotify.png"
+    },
+    {
+      "name": "Starbucks",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Starbucks.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Stash.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Steam.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Surge.png"
+    },
+    {
+      "name": "Teams",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Teams.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Telegram.png"
+    },
+    {
+      "name": "TelegramClassic",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/TelegramClassic.png"
+    },
+    {
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Threads.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/TikTok.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Twitch.png"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Walmart.png"
+    },
+    {
+      "name": "WeChat",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/WeChat.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/WeTV.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/WhatsApp.png"
+    },
+    {
+      "name": "WireGuard",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/WireGuard.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/X.png"
+    },
+    {
+      "name": "Xbox",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Xbox.png"
+    },
+    {
+      "name": "YOUKU",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/YOUKU.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/YouTube.png"
+    },
+    {
+      "name": "YouTubeMusic",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/YouTubeMusic.png"
+    },
+    {
+      "name": "Zoom",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/Zoom.png"
+    },
+    {
+      "name": "anigamer",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/anigamer.png"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/bilibili.png"
+    },
+    {
+      "name": "eBay",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/eBay.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/iCloud.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/iQIYI.png"
+    },
+    {
+      "name": "sing-box",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/apps/sing-box.png"
+    },
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/AI.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Airport.png"
+    },
+    {
+      "name": "Auto",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Auto.png"
+    },
+    {
+      "name": "Direct",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Direct.png"
+    },
+    {
+      "name": "Domestic",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Domestic.png"
+    },
+    {
+      "name": "Download",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Download.png"
+    },
+    {
+      "name": "Earth",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Earth.png"
+    },
+    {
+      "name": "Fallback",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Fallback.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Final.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Game.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Global.png"
+    },
+    {
+      "name": "LoadBalance",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/LoadBalance.png"
+    },
+    {
+      "name": "Planet",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Planet.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Proxy.png"
+    },
+    {
+      "name": "Reject",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Reject.png"
+    },
+    {
+      "name": "Select",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Select.png"
+    },
+    {
+      "name": "Shopping",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Shopping.png"
+    },
+    {
+      "name": "Social",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Social.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Streaming.png"
+    },
+    {
+      "name": "Test",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/Test.png"
+    },
+    {
+      "name": "UrlTest",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/groups/UrlTest.png"
+    },
+    {
+      "name": "AE",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/AE.png"
+    },
+    {
+      "name": "AR",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/AR.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/AU.png"
+    },
+    {
+      "name": "BR",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/BR.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/CA.png"
+    },
+    {
+      "name": "CH",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/CH.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/CN.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/DE.png"
+    },
+    {
+      "name": "FI",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/FI.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/FR.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/HK.png"
+    },
+    {
+      "name": "IN",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/IN.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/KR.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/MO.png"
+    },
+    {
+      "name": "MY",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/MY.png"
+    },
+    {
+      "name": "NG",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/NG.png"
+    },
+    {
+      "name": "NL",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/NL.png"
+    },
+    {
+      "name": "PH",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/PH.png"
+    },
+    {
+      "name": "PL",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/PL.png"
+    },
+    {
+      "name": "SE",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/SE.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/SG.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/TH.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/TW.png"
+    },
+    {
+      "name": "UA",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/UA.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/UK.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/US.png"
+    },
+    {
+      "name": "VN",
+      "url": "https://raw.githubusercontent.com/yxfxxoo/Rules/main/icons/flags/VN.png"
+    }
+  ]
+}
