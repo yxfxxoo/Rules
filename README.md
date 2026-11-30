@@ -9,3 +9,19 @@ Surge 分流规则模块（.sgmodule），在 Surge 中通过 raw 链接引用�
 | 流媒体（F1 TV、緯來、SBS、France TV、ITVX、RTVE、RaiPlay、iHeart、NBC） | https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1_TV.sgmodule |
 
 规则里引用的策略组名（US、NL、TW、AU、FR、UK、ES、IT、Twitter 等）需与 Surge 当前配置中的策略组对应。
+
+## .list 版本（RULE-SET 引用）
+
+| 规则集 | raw 链接 |
+|---|---|
+| Ai | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Ai.list |
+| Meta | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Meta.list |
+| 流媒体 | https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1_TV.list |
+
+在 Surge 配置的 [Rule] 里引用，例如：
+
+```
+RULE-SET,https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1_TV.list,US
+```
+
+每条规则自带策略时以文件内为准，RULE-SET 行末的策略只作兜底。
