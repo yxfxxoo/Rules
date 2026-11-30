@@ -1,0 +1,17 @@
+# =======================================
+# Grok 与 Twitter（X）分流规则（精简版）
+# 规则不带策略，走向由 Surge 配置里 RULE-SET 行末的策略决定
+# =======================================
+
+# ── Twitter / X ──
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,pscp.tv
+
+# ── Grok ──
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,x-ai.com
+DOMAIN-KEYWORD,grok

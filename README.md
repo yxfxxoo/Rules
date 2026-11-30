@@ -15,6 +15,7 @@ Surge 分流规则模块（.sgmodule），在 Surge 中通过 raw 链接引用�
 | 规则集 | raw 链接 |
 |---|---|
 | Ai | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Ai.list |
+| Grok 与 Twitter | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Grok_Twitter.list |
 | Meta | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Meta.list |
 | Meta 四件套（Instagram、Facebook、Threads、Muse） | https://raw.githubusercontent.com/yxfxxoo/Rules/main/MetaApps.list |
 | 流媒体 | https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1_TV.list |
