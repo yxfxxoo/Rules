@@ -1,6 +1,6 @@
 # =======================================
 # Meta 四件套分流规则（精简版，只留主要规则）
-# 覆盖应用：Instagram / Facebook / Threads / Muse（Meta AI）/ Grok / Cursor
+# 覆盖应用：Instagram / Facebook / Threads / Muse（Meta AI）
 # 规则不带策略，走向由 Surge 配置里 RULE-SET 行末的策略决定
 # =======================================
 
@@ -25,17 +25,3 @@ DOMAIN-SUFFIX,threads.net
 # ── Muse（Meta AI）──
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
-
-# ── Grok / SpaceXSI 核心与登录 ──
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,grokusercontent.com
-DOMAIN-SUFFIX,grokipedia.com
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,spacexsi.com
-
-# ── Grok Bot API 与云端电脑（Cursor 基础设施）──
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursorvm.com
-DOMAIN-SUFFIX,cursor-cdn.com
-DOMAIN-SUFFIX,cursorapi.com
