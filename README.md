@@ -6,6 +6,7 @@ Surge 分流规则集（.list），在 Surge 配置的 [Rule] 里通过 RULE-SET
 |---|---|---|
 | Meta 四件套 | Instagram、Facebook、Threads、Muse（Meta AI） | https://raw.githubusercontent.com/yxfxxoo/Rules/main/MetaApps.list |
 | Grok 与 Twitter | Twitter（X）、Grok、SpaceXSI、Cursor | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Grok_Twitter.list |
+| Claude | Claude、Anthropic、MCP | https://raw.githubusercontent.com/yxfxxoo/Rules/main/Claude.list |
 | F1 TV 与 Formula1 | F1 TV、Formula1 官网与官方家族 | https://raw.githubusercontent.com/yxfxxoo/Rules/main/F1TV.list |
 
 引用示例：
