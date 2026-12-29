@@ -1,0 +1,41 @@
+# =======================================
+# Apple Intelligence / PCC 分流规则
+# 规则不带策略，走向由 Surge 配置里 RULE-SET 行末的策略决定
+# 用法：RULE-SET,https://raw.githubusercontent.com/yxfxxoo/Rules/main/AppleIntelligence.list,Intelligence
+# 注意：
+# 1. 必须放在 iCloud / Apple 全家桶直连规则之前，否则 PCC 域名会被直连截胡、泄漏大陆 IP 被拒
+# 2. 策略组选支持 UDP 的低延迟美国节点；PCC 强依赖 UDP 443 (QUIC)，
+#    配置里不要用 block-quic 阻断这些域名（block-quic = all-proxy 会掐断高质量消除/扩图）
+# 3. 中文普通话 Siri 的 guzzoni.apple.com、*.siri.apple.com 不要放进本表，
+#    需单独 DIRECT 并加入 always-real-ip，走代理会报错
+# 4. gspe1-ssl.ls.apple.com、smoot.apple.com 有证书固定，严禁开启 MITM 解密
+# 来源：Kianuni/AppleFlow Apple-PCC.list（2026-12-29 整理）
+# =======================================
+
+# ── 区域准入与设备资格 ──
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,smp-device-content.apple.com
+
+# ── Siri AI 云端推理 ──
+DOMAIN,api-siri-prod.apple.com
+
+# ── PCC 令牌签发与隐私推理网关 ──
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-api.fe2.apple-dns.net
+DOMAIN,mask.icloud.com
+DOMAIN,mask-h2.icloud.com
+
+# ── 相册高质量消除 / 扩图云端推理 ──
+DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com
+DOMAIN-SUFFIX,app.apple.com
+
+# ── PCC 隐私云计算中继 ──
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN,apple-carry-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
